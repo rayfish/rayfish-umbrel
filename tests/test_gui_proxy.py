@@ -35,6 +35,13 @@ class DashboardControlsTest(unittest.TestCase):
             self.assertIn(f'<option value="{mode}">', self.html)
         self.assertIn('["dns", $("dnsMode").value]', self.html)
 
+    def test_dashboard_tracks_current_ray_cli_layout(self):
+        self.assertIn('data-page="firewall"', self.html)
+        self.assertIn('data-page="files"', self.html)
+        self.assertIn('data.identity', self.html)
+        self.assertNotIn('data.contact_id', self.html)
+        self.assertNotIn('autoUpdateToggle', self.html)
+
 
 class ProxyRoutesTest(unittest.TestCase):
     @classmethod
