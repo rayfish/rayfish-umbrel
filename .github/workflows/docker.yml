@@ -15,7 +15,7 @@ on:
       image_tag:
         description: Umbrel image tag
         required: true
-        default: v0.5.19-umbrel.1
+        default: v0.5.19-umbrel.2
 
 permissions:
   contents: read

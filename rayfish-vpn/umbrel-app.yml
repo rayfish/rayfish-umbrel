@@ -35,10 +35,11 @@ repo: https://github.com/rayfish/rayfish
 support: https://github.com/rayfish/rayfish/issues
 gallery: []
 releaseNotes: >-
-  Updates Rayfish to 0.5.19: adds Mainline DHT discovery alongside HTTPS,
-  speeds up Linux forwarding with TUN and QUIC UDP offload plus LTO builds,
-  lets you send multiple network invites to the same peer, and improves Linux
-  exit-node routing and daemon restarts.
+  Updates Rayfish to 0.5.19 and refreshes the dashboard: adds a top-level
+  Firewall view with per-network rules, presets, and suggestion review,
+  collapsible and searchable networks and peers, identity-based direct
+  connections, Mainline DHT discovery alongside HTTPS, and faster Linux
+  forwarding.
 dependencies: []
 path: ""
 defaultUsername: ""
