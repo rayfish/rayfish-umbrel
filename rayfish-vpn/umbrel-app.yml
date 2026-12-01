@@ -4,7 +4,7 @@ name: Rayfish
 tagline: Your machines, on one private network, anywhere
 icon: https://raw.githubusercontent.com/rayfish/rayfish-umbrel/master/rayfish-vpn/icon.png
 category: networking
-version: "0.5.17"
+version: "0.5.19"
 port: 8480
 description: >-
   Rayfish is a peer-to-peer mesh VPN that puts your Umbrel, laptop, phone, and
@@ -35,9 +35,10 @@ repo: https://github.com/rayfish/rayfish
 support: https://github.com/rayfish/rayfish/issues
 gallery: []
 releaseNotes: >-
-  Updates Rayfish to 0.5.17: devices on Wi-Fi that rewrites DNS answers now
-  join the mesh, interrupted file downloads resume by themselves, large
-  transfers stall less, and SSH keeps command exit statuses.
+  Updates Rayfish to 0.5.19: adds Mainline DHT discovery alongside HTTPS,
+  speeds up Linux forwarding with TUN and QUIC UDP offload plus LTO builds,
+  lets you send multiple network invites to the same peer, and improves Linux
+  exit-node routing and daemon restarts.
 dependencies: []
 path: ""
 defaultUsername: ""

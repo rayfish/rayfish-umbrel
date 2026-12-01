@@ -1,7 +1,7 @@
 name: docker
 
-# Push a tag such as v0.5.17-umbrel.1 to build that image from the Rayfish
-# release v0.5.17, or run it by hand with both values.
+# Push a tag such as v0.5.19-umbrel.1 to build that image from the Rayfish
+# release v0.5.19, or run it by hand with both values.
 on:
   push:
     tags:
@@ -11,11 +11,11 @@ on:
       ray_ref:
         description: Published Rayfish release tag
         required: true
-        default: v0.5.17
+        default: v0.5.19
       image_tag:
         description: Umbrel image tag
         required: true
-        default: v0.5.17-umbrel.1
+        default: v0.5.19-umbrel.1
 
 permissions:
   contents: read
