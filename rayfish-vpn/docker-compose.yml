@@ -8,7 +8,7 @@ services:
     # interface and routes, so mesh peers can reach every service on the
     # Umbrel and the Umbrel can reach mesh peers.
     network_mode: "host"
-    image: ghcr.io/rayfish/rayfish-umbrel:v0.5.19-umbrel.2@sha256:fe3aef828943c09572c52ea2680d7fda88e7c802846ceb785a5918abf51161a9
+    image: ghcr.io/rayfish/rayfish-umbrel:v0.5.23-umbrel.1@sha256:3ab5514ee0f093ee4138972f58cd23c629ea6753a90d0012445e595589185d34
     restart: on-failure
     stop_grace_period: 1m
     # Required for the daemon to manage the host TUN interface and routes.
